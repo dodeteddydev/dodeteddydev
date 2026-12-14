@@ -1,4 +1,4 @@
-Hi 👋🏻, I'm Dode Teddy — a Frontend Developer who's actively leveling up.
+Hi 👋🏻, I'm Dode Teddy — a Web Developer who's actively leveling up.
 
 🚀 Check out my [Portfolio](https://dodeteddydev.my.id/)
 
